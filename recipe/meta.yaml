@@ -16,7 +16,7 @@ build:
     # The COIN-OR libraries are static on Windows, and CoinUtils calls LAPACK
     - set "LINK=%LINK% %LIBRARY_LIB%\mkl_rt.lib"  # [win]
     - {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 0
+  number: 1
 
 requirements:
   build:
